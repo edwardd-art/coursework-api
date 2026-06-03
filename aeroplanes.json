@@ -1,0 +1,2970 @@
+[
+  {
+    "icao24": "471efd",
+    "callsign": "WMT5RX",
+    "origin_country": "Hungary",
+    "velocity": 219.42,
+    "baro_altitude": 10370.82,
+    "geo_altitude": 10645.14
+  },
+  {
+    "icao24": "4aca84",
+    "callsign": "NSZ2953",
+    "origin_country": "Sweden",
+    "velocity": 245.06,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11917.68
+  },
+  {
+    "icao24": "4aca89",
+    "callsign": "NSZ4608",
+    "origin_country": "Sweden",
+    "velocity": 235.39,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "471f6e",
+    "callsign": "WMT9NT",
+    "origin_country": "Hungary",
+    "velocity": 243.65,
+    "baro_altitude": 6515.1,
+    "geo_altitude": 6758.94
+  },
+  {
+    "icao24": "471f5d",
+    "callsign": "WMT6039",
+    "origin_country": "Hungary",
+    "velocity": 229.58,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12169.14
+  },
+  {
+    "icao24": "471f3e",
+    "callsign": "WMT508",
+    "origin_country": "Hungary",
+    "velocity": 70.9,
+    "baro_altitude": 205.74,
+    "geo_altitude": 220.98
+  },
+  {
+    "icao24": "471f37",
+    "callsign": "WZZ62",
+    "origin_country": "Hungary",
+    "velocity": 245.46,
+    "baro_altitude": 10066.02,
+    "geo_altitude": 10370.82
+  },
+  {
+    "icao24": "471f00",
+    "callsign": "WMT5AJ",
+    "origin_country": "Hungary",
+    "velocity": 244.12,
+    "baro_altitude": 7338.06,
+    "geo_altitude": 7612.38
+  },
+  {
+    "icao24": "8852e1",
+    "callsign": "THA923",
+    "origin_country": "Thailand",
+    "velocity": 252.51,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11582.4
+  },
+  {
+    "icao24": "4bb4f4",
+    "callsign": "MGH887",
+    "origin_country": "Turkey",
+    "velocity": 240.2,
+    "baro_altitude": 10980.42,
+    "geo_altitude": 11323.32
+  },
+  {
+    "icao24": "471fac",
+    "callsign": "WZZ301",
+    "origin_country": "Hungary",
+    "velocity": 227.54,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11155.68
+  },
+  {
+    "icao24": "4bc859",
+    "callsign": "PGT1927",
+    "origin_country": "Turkey",
+    "velocity": 94.33,
+    "baro_altitude": 838.2,
+    "geo_altitude": 929.64
+  },
+  {
+    "icao24": "4bc84e",
+    "callsign": "PGT386",
+    "origin_country": "Turkey",
+    "velocity": 225.25,
+    "baro_altitude": 10355.58,
+    "geo_altitude": 10622.28
+  },
+  {
+    "icao24": "4bc85a",
+    "callsign": "PGT236",
+    "origin_country": "Turkey",
+    "velocity": 248.84,
+    "baro_altitude": 11285.22,
+    "geo_altitude": 11582.4
+  },
+  {
+    "icao24": "4bc844",
+    "callsign": "PGT75CU",
+    "origin_country": "Turkey",
+    "velocity": 237.78,
+    "baro_altitude": 7399.02,
+    "geo_altitude": 7711.44
+  },
+  {
+    "icao24": "4bb567",
+    "callsign": "CAI9402",
+    "origin_country": "Turkey",
+    "velocity": 0.77,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4bb563",
+    "callsign": "CAI9114",
+    "origin_country": "Turkey",
+    "velocity": 245.8,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11262.36
+  },
+  {
+    "icao24": "4bc894",
+    "callsign": "PGT71QP",
+    "origin_country": "Turkey",
+    "velocity": 72.7,
+    "baro_altitude": 213.36,
+    "geo_altitude": 243.84
+  },
+  {
+    "icao24": "73806c",
+    "callsign": "ELY364",
+    "origin_country": "Israel",
+    "velocity": 233.38,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11635.74
+  },
+  {
+    "icao24": "4068f6",
+    "callsign": "EXS4YH",
+    "origin_country": "United Kingdom",
+    "velocity": 242.03,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11330.94
+  },
+  {
+    "icao24": "738065",
+    "callsign": "ELY344",
+    "origin_country": "Israel",
+    "velocity": 246.26,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "3c4a0f",
+    "callsign": "DLH796",
+    "origin_country": "Germany",
+    "velocity": 241.84,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10965.18
+  },
+  {
+    "icao24": "738056",
+    "callsign": "ELY352",
+    "origin_country": "Israel",
+    "velocity": 225.39,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "406900",
+    "callsign": "EXS5R",
+    "origin_country": "United Kingdom",
+    "velocity": 226.52,
+    "baro_altitude": 10629.9,
+    "geo_altitude": 9265.92
+  },
+  {
+    "icao24": "4a3121",
+    "callsign": "AIZ284",
+    "origin_country": "Romania",
+    "velocity": 218.36,
+    "baro_altitude": 11285.22,
+    "geo_altitude": 11567.16
+  },
+  {
+    "icao24": "40690d",
+    "callsign": "EZY15KF",
+    "origin_country": "United Kingdom",
+    "velocity": 227.72,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "471dbc",
+    "callsign": "WMT7CD",
+    "origin_country": "Hungary",
+    "velocity": 227.33,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11247.12
+  },
+  {
+    "icao24": "452142",
+    "callsign": "LZB408",
+    "origin_country": "Bulgaria",
+    "velocity": 92.41,
+    "baro_altitude": 1021.08,
+    "geo_altitude": 1066.8
+  },
+  {
+    "icao24": "471da8",
+    "callsign": "WZZ513",
+    "origin_country": "Hungary",
+    "velocity": 231.31,
+    "baro_altitude": 8923.02,
+    "geo_altitude": 9227.82
+  },
+  {
+    "icao24": "452138",
+    "callsign": "AMQ364",
+    "origin_country": "Bulgaria",
+    "velocity": 222.1,
+    "baro_altitude": 10660.38,
+    "geo_altitude": 10988.04
+  },
+  {
+    "icao24": "471db3",
+    "callsign": "WMT8154",
+    "origin_country": "Hungary",
+    "velocity": 91.07,
+    "baro_altitude": 762.0,
+    "geo_altitude": 800.1
+  },
+  {
+    "icao24": "300a44",
+    "callsign": "LSI220",
+    "origin_country": "Italy",
+    "velocity": 232.41,
+    "baro_altitude": 9753.6,
+    "geo_altitude": 10081.26
+  },
+  {
+    "icao24": "4bb2ab",
+    "callsign": "TKJ6RK",
+    "origin_country": "Turkey",
+    "velocity": 177.71,
+    "baro_altitude": 4297.68,
+    "geo_altitude": 4503.42
+  },
+  {
+    "icao24": "4bb2af",
+    "callsign": "TKJ8SH",
+    "origin_country": "Turkey",
+    "velocity": 244.73,
+    "baro_altitude": 9105.9,
+    "geo_altitude": 9479.28
+  },
+  {
+    "icao24": "4892c0",
+    "callsign": "ENT7040",
+    "origin_country": "Poland",
+    "velocity": 227.13,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11963.4
+  },
+  {
+    "icao24": "7380ca",
+    "callsign": "ELY092",
+    "origin_country": "Israel",
+    "velocity": 231.89,
+    "baro_altitude": 11574.78,
+    "geo_altitude": 11925.3
+  },
+  {
+    "icao24": "4bb322",
+    "callsign": "THY3200",
+    "origin_country": "Turkey",
+    "velocity": 248.05,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "4bb264",
+    "callsign": "THY364",
+    "origin_country": "Turkey",
+    "velocity": 243.18,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10066.02
+  },
+  {
+    "icao24": "4bb263",
+    "callsign": "THY327",
+    "origin_country": "Turkey",
+    "velocity": 206.91,
+    "baro_altitude": 10378.44,
+    "geo_altitude": 10675.62
+  },
+  {
+    "icao24": "4bb294",
+    "callsign": "TKJ3013",
+    "origin_country": "Turkey",
+    "velocity": 210.19,
+    "baro_altitude": 8427.72,
+    "geo_altitude": 8778.24
+  },
+  {
+    "icao24": "4bb28d",
+    "callsign": "THY6BP",
+    "origin_country": "Turkey",
+    "velocity": 182.9,
+    "baro_altitude": 5105.4,
+    "geo_altitude": 8199.12
+  },
+  {
+    "icao24": "406752",
+    "callsign": "EZY85HY",
+    "origin_country": "United Kingdom",
+    "velocity": 233.94,
+    "baro_altitude": 10980.42,
+    "geo_altitude": 11254.74
+  },
+  {
+    "icao24": "780a35",
+    "callsign": "CPA289",
+    "origin_country": "China",
+    "velocity": 242.2,
+    "baro_altitude": 9753.6,
+    "geo_altitude": 10050.78
+  },
+  {
+    "icao24": "89638d",
+    "callsign": "ABY615",
+    "origin_country": "United Arab Emirates",
+    "velocity": 121.29,
+    "baro_altitude": 2506.98,
+    "geo_altitude": 2644.14
+  },
+  {
+    "icao24": "89505a",
+    "callsign": "RBA4",
+    "origin_country": "Brunei Darussalam",
+    "velocity": 4.12,
+    "baro_altitude": 11879.58,
+    "geo_altitude": 10919.46
+  },
+  {
+    "icao24": "800735",
+    "callsign": "AIC158",
+    "origin_country": "India",
+    "velocity": 253.74,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11567.16
+  },
+  {
+    "icao24": "6832bf",
+    "callsign": "TGI1826",
+    "origin_country": "Kazakhstan",
+    "velocity": 4.15,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 10622.28
+  },
+  {
+    "icao24": "484ee4",
+    "callsign": "KLM1961",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 226.85,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12176.76
+  },
+  {
+    "icao24": "4bb185",
+    "callsign": "THY196",
+    "origin_country": "Turkey",
+    "velocity": 210.35,
+    "baro_altitude": 5791.2,
+    "geo_altitude": 5852.16
+  },
+  {
+    "icao24": "4bb150",
+    "callsign": "THY6437",
+    "origin_country": "Turkey",
+    "velocity": 241.84,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12230.1
+  },
+  {
+    "icao24": "4ac9c5",
+    "callsign": "BLX496",
+    "origin_country": "Sweden",
+    "velocity": 244.29,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11247.12
+  },
+  {
+    "icao24": "40688f",
+    "callsign": "BAW257",
+    "origin_country": "United Kingdom",
+    "velocity": 255.55,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12184.38
+  },
+  {
+    "icao24": "781e4d",
+    "callsign": "CCA912",
+    "origin_country": "China",
+    "velocity": 263.47,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12039.6
+  },
+  {
+    "icao24": "4bb025",
+    "callsign": "TKJ5XE",
+    "origin_country": "Turkey",
+    "velocity": 140.85,
+    "baro_altitude": 2819.4,
+    "geo_altitude": 2941.32
+  },
+  {
+    "icao24": "485ecc",
+    "callsign": "KLM835",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 261.53,
+    "baro_altitude": 8839.2,
+    "geo_altitude": 9113.52
+  },
+  {
+    "icao24": "4bb02b",
+    "callsign": "TKJ2AR",
+    "origin_country": "Turkey",
+    "velocity": 234.18,
+    "baro_altitude": 8915.4,
+    "geo_altitude": 9250.68
+  },
+  {
+    "icao24": "4bb072",
+    "callsign": "THY1NM",
+    "origin_country": "Turkey",
+    "velocity": 151.11,
+    "baro_altitude": 2796.54,
+    "geo_altitude": 2926.08
+  },
+  {
+    "icao24": "ac3857",
+    "callsign": "FDX8",
+    "origin_country": "United States",
+    "velocity": 260.65,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11620.5
+  },
+  {
+    "icao24": "48af0f",
+    "callsign": "LOT4EV",
+    "origin_country": "Poland",
+    "velocity": 160.42,
+    "baro_altitude": 784.86,
+    "geo_altitude": -175.26
+  },
+  {
+    "icao24": "48af09",
+    "callsign": "LOT147",
+    "origin_country": "Poland",
+    "velocity": 219.24,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11635.74
+  },
+  {
+    "icao24": "48af08",
+    "callsign": "LOT6402",
+    "origin_country": "Poland",
+    "velocity": 222.29,
+    "baro_altitude": 9258.3,
+    "geo_altitude": 9525.0
+  },
+  {
+    "icao24": "461f62",
+    "callsign": "FIN6DR",
+    "origin_country": "Finland",
+    "velocity": 9.83,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 10927.08
+  },
+  {
+    "icao24": "89656b",
+    "callsign": "FDB3VG",
+    "origin_country": "United Arab Emirates",
+    "velocity": 222.75,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11971.02
+  },
+  {
+    "icao24": "781eb8",
+    "callsign": "CES788",
+    "origin_country": "China",
+    "velocity": 249.09,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11437.62
+  },
+  {
+    "icao24": "781ec3",
+    "callsign": "CCA949",
+    "origin_country": "China",
+    "velocity": 248.66,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11117.58
+  },
+  {
+    "icao24": "4b991a",
+    "callsign": "FHY731",
+    "origin_country": "Turkey",
+    "velocity": 224.97,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11353.8
+  },
+  {
+    "icao24": "461f31",
+    "callsign": "FIN1836",
+    "origin_country": "Finland",
+    "velocity": 498.43,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12100.56
+  },
+  {
+    "icao24": "48adab",
+    "callsign": "LOT6RF",
+    "origin_country": "Poland",
+    "velocity": 180.23,
+    "baro_altitude": 4655.82,
+    "geo_altitude": 4792.98
+  },
+  {
+    "icao24": "4b8563",
+    "callsign": "TCAKC",
+    "origin_country": "Turkey",
+    "velocity": 7.72,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "461fa9",
+    "callsign": "FIN6AK",
+    "origin_country": "Finland",
+    "velocity": 495.58,
+    "baro_altitude": 11894.82,
+    "geo_altitude": 11833.86
+  },
+  {
+    "icao24": "461fa3",
+    "callsign": "FIN1808",
+    "origin_country": "Finland",
+    "velocity": 130.68,
+    "baro_altitude": 1310.64,
+    "geo_altitude": 1333.5
+  },
+  {
+    "icao24": "461fa0",
+    "callsign": "FIN4AR",
+    "origin_country": "Finland",
+    "velocity": 519.48,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11315.7
+  },
+  {
+    "icao24": "70000b",
+    "callsign": "KMF9921",
+    "origin_country": "Afghanistan",
+    "velocity": 198.75,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11269.98
+  },
+  {
+    "icao24": "781fa5",
+    "callsign": "CSN346",
+    "origin_country": "China",
+    "velocity": 248.39,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11391.9
+  },
+  {
+    "icao24": "407914",
+    "callsign": "EXS473Q",
+    "origin_country": "United Kingdom",
+    "velocity": 228.15,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11323.32
+  },
+  {
+    "icao24": "407992",
+    "callsign": "BAW11",
+    "origin_country": "United Kingdom",
+    "velocity": 260.39,
+    "baro_altitude": 9448.8,
+    "geo_altitude": 9745.98
+  },
+  {
+    "icao24": "ae51c8",
+    "callsign": "HAZE74",
+    "origin_country": "United States",
+    "velocity": 9.27,
+    "baro_altitude": 114.3,
+    "geo_altitude": 144.78
+  },
+  {
+    "icao24": "1affff",
+    "callsign": "EW600EP",
+    "origin_country": "Russian Federation",
+    "velocity": 38.09,
+    "baro_altitude": 434.34,
+    "geo_altitude": 746.76
+  },
+  {
+    "icao24": "15205f",
+    "callsign": "SVR271",
+    "origin_country": "Russian Federation",
+    "velocity": 441.28,
+    "baro_altitude": 1783.08,
+    "geo_altitude": 1805.94
+  },
+  {
+    "icao24": "8965b3",
+    "callsign": "FDB1406",
+    "origin_country": "United Arab Emirates",
+    "velocity": 237.42,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11574.78
+  },
+  {
+    "icao24": "76cd79",
+    "callsign": "SIA325",
+    "origin_country": "Singapore",
+    "velocity": 251.99,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10942.32
+  },
+  {
+    "icao24": "8965c1",
+    "callsign": "FDB1QS",
+    "origin_country": "United Arab Emirates",
+    "velocity": 240.16,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11605.26
+  },
+  {
+    "icao24": "15207a",
+    "callsign": "NWS3302",
+    "origin_country": "Russian Federation",
+    "velocity": 246.63,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11460.48
+  },
+  {
+    "icao24": "4b984f",
+    "callsign": "FHY8501",
+    "origin_country": "Turkey",
+    "velocity": 226.58,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11902.44
+  },
+  {
+    "icao24": "15200c",
+    "callsign": "AFL1605",
+    "origin_country": "Russian Federation",
+    "velocity": 27.82,
+    "baro_altitude": 4168.14,
+    "geo_altitude": 3208.02
+  },
+  {
+    "icao24": "152014",
+    "callsign": "AFL1484",
+    "origin_country": "Russian Federation",
+    "velocity": 2.57,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "152029",
+    "callsign": "AFL1984",
+    "origin_country": "Russian Federation",
+    "velocity": 82.98,
+    "baro_altitude": 220.98,
+    "geo_altitude": 243.84
+  },
+  {
+    "icao24": "152023",
+    "callsign": "AFL1956",
+    "origin_country": "Russian Federation",
+    "velocity": 27.65,
+    "baro_altitude": 8763.0,
+    "geo_altitude": 7795.26
+  },
+  {
+    "icao24": "152020",
+    "callsign": "AFL1072",
+    "origin_country": "Russian Federation",
+    "velocity": 83.48,
+    "baro_altitude": 190.5,
+    "geo_altitude": 213.36
+  },
+  {
+    "icao24": "15202c",
+    "callsign": "AFL799",
+    "origin_country": "Russian Federation",
+    "velocity": 245.03,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10980.42
+  },
+  {
+    "icao24": "152032",
+    "callsign": "AFL1478",
+    "origin_country": "Russian Federation",
+    "velocity": 0.0,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "152044",
+    "callsign": "SVR3560",
+    "origin_country": "Russian Federation",
+    "velocity": 252.31,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10934.7
+  },
+  {
+    "icao24": "4bcd83",
+    "callsign": "SXS57V",
+    "origin_country": "Turkey",
+    "velocity": 240.0,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11612.88
+  },
+  {
+    "icao24": "78029e",
+    "callsign": "CSS118",
+    "origin_country": "China",
+    "velocity": 247.05,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10774.68
+  },
+  {
+    "icao24": "49d563",
+    "callsign": "TVP7439",
+    "origin_country": "Czech Republic",
+    "velocity": 75.27,
+    "baro_altitude": 175.26,
+    "geo_altitude": 190.5
+  },
+  {
+    "icao24": "5082ef",
+    "callsign": "MGH873",
+    "origin_country": "Ukraine",
+    "velocity": 233.83,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 10728.96
+  },
+  {
+    "icao24": "781555",
+    "callsign": "CHH7966",
+    "origin_country": "China",
+    "velocity": 253.56,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12077.7
+  },
+  {
+    "icao24": "781591",
+    "callsign": "CHH7986",
+    "origin_country": "China",
+    "velocity": 254.41,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12092.94
+  },
+  {
+    "icao24": "3c70c1",
+    "callsign": "GEC8460",
+    "origin_country": "Germany",
+    "velocity": 253.92,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11574.78
+  },
+  {
+    "icao24": "3c70c9",
+    "callsign": "GEC8384",
+    "origin_country": "Germany",
+    "velocity": 236.1,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10934.7
+  },
+  {
+    "icao24": "4ba9fa",
+    "callsign": "THY6432",
+    "origin_country": "Turkey",
+    "velocity": 238.22,
+    "baro_altitude": 12496.8,
+    "geo_altitude": 12816.84
+  },
+  {
+    "icao24": "71c006",
+    "callsign": "KAL908",
+    "origin_country": "Republic of Korea",
+    "velocity": 261.24,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10370.82
+  },
+  {
+    "icao24": "502d28",
+    "callsign": "BTI3U9",
+    "origin_country": "Latvia",
+    "velocity": 189.18,
+    "baro_altitude": 6103.62,
+    "geo_altitude": 6225.54
+  },
+  {
+    "icao24": "502d3f",
+    "callsign": "BTI724",
+    "origin_country": "Latvia",
+    "velocity": 187.09,
+    "baro_altitude": 8953.5,
+    "geo_altitude": 5600.7
+  },
+  {
+    "icao24": "406fda",
+    "callsign": "EZY79TV",
+    "origin_country": "United Kingdom",
+    "velocity": 227.72,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11330.94
+  },
+  {
+    "icao24": "502d46",
+    "callsign": "AUA719",
+    "origin_country": "Latvia",
+    "velocity": 236.98,
+    "baro_altitude": 8839.2,
+    "geo_altitude": 9098.28
+  },
+  {
+    "icao24": "502d5f",
+    "callsign": "BTI3LR",
+    "origin_country": "Latvia",
+    "velocity": 190.5,
+    "baro_altitude": 6979.92,
+    "geo_altitude": 5814.06
+  },
+  {
+    "icao24": "71c076",
+    "callsign": "KAL9576",
+    "origin_country": "Republic of Korea",
+    "velocity": 266.67,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10965.18
+  },
+  {
+    "icao24": "040088",
+    "callsign": "ETH725",
+    "origin_country": "Ethiopia",
+    "velocity": 250.12,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12207.24
+  },
+  {
+    "icao24": "06a2e0",
+    "callsign": "QTR8256",
+    "origin_country": "Qatar",
+    "velocity": 246.67,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 11033.76
+  },
+  {
+    "icao24": "49d420",
+    "callsign": "TVQ6165",
+    "origin_country": "Czech Republic",
+    "velocity": 227.62,
+    "baro_altitude": 12192.0,
+    "geo_altitude": 12550.14
+  },
+  {
+    "icao24": "502cc8",
+    "callsign": "ASL22G",
+    "origin_country": "Latvia",
+    "velocity": 151.91,
+    "baro_altitude": 3360.42,
+    "geo_altitude": 3459.48
+  },
+  {
+    "icao24": "502cd7",
+    "callsign": "BTI2YQ",
+    "origin_country": "Latvia",
+    "velocity": 137.2,
+    "baro_altitude": 2194.56,
+    "geo_altitude": 2240.28
+  },
+  {
+    "icao24": "502cd0",
+    "callsign": "BTI32B",
+    "origin_country": "Latvia",
+    "velocity": 194.24,
+    "baro_altitude": 7094.22,
+    "geo_altitude": 7155.18
+  },
+  {
+    "icao24": "502d96",
+    "callsign": "BTI36D",
+    "origin_country": "Latvia",
+    "velocity": 150.68,
+    "baro_altitude": 3444.24,
+    "geo_altitude": 3512.82
+  },
+  {
+    "icao24": "502d7c",
+    "callsign": "ASL11B",
+    "origin_country": "Latvia",
+    "velocity": 2.83,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "502d9f",
+    "callsign": "BTI35Z",
+    "origin_country": "Latvia",
+    "velocity": 183.37,
+    "baro_altitude": 4991.1,
+    "geo_altitude": 5082.54
+  },
+  {
+    "icao24": "406d27",
+    "callsign": "EXS78PB",
+    "origin_country": "United Kingdom",
+    "velocity": 239.17,
+    "baro_altitude": 12192.0,
+    "geo_altitude": 12527.28
+  },
+  {
+    "icao24": "406d4c",
+    "callsign": "VIR354",
+    "origin_country": "United Kingdom",
+    "velocity": 244.14,
+    "baro_altitude": 11269.98,
+    "geo_altitude": 11551.92
+  },
+  {
+    "icao24": "48e9f6",
+    "callsign": "RYR5AU",
+    "origin_country": "Poland",
+    "velocity": 110.64,
+    "baro_altitude": 1219.2,
+    "geo_altitude": 1272.54
+  },
+  {
+    "icao24": "abdaa4",
+    "callsign": "GTI5561",
+    "origin_country": "United States",
+    "velocity": 267.1,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10957.56
+  },
+  {
+    "icao24": "71c227",
+    "callsign": "TWB406",
+    "origin_country": "Republic of Korea",
+    "velocity": 253.15,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11635.74
+  },
+  {
+    "icao24": "4ba90f",
+    "callsign": "THY5303",
+    "origin_country": "Turkey",
+    "velocity": 110.62,
+    "baro_altitude": 1417.32,
+    "geo_altitude": 1501.14
+  },
+  {
+    "icao24": "4ba892",
+    "callsign": "THY6541",
+    "origin_country": "Turkey",
+    "velocity": 243.85,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12192.0
+  },
+  {
+    "icao24": "479d40",
+    "callsign": "NOZ71PZ",
+    "origin_country": "Norway",
+    "velocity": 230.58,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 9311.64
+  },
+  {
+    "icao24": "71c361",
+    "callsign": "AAR502",
+    "origin_country": "Republic of Korea",
+    "velocity": 263.22,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11605.26
+  },
+  {
+    "icao24": "155c63",
+    "callsign": "RWZ1642",
+    "origin_country": "Russian Federation",
+    "velocity": 224.23,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 10538.46
+  },
+  {
+    "icao24": "48e95e",
+    "callsign": "LOT727",
+    "origin_country": "Poland",
+    "velocity": 237.43,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10949.94
+  },
+  {
+    "icao24": "407e68",
+    "callsign": "EXS76BE",
+    "origin_country": "United Kingdom",
+    "velocity": 225.69,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11856.72
+  },
+  {
+    "icao24": "407e69",
+    "callsign": "EXS67E",
+    "origin_country": "United Kingdom",
+    "velocity": 231.7,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11285.22
+  },
+  {
+    "icao24": "71c381",
+    "callsign": "AAR512",
+    "origin_country": "Republic of Korea",
+    "velocity": 265.17,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11612.88
+  },
+  {
+    "icao24": "407e53",
+    "callsign": "EXS76RT",
+    "origin_country": "United Kingdom",
+    "velocity": 239.33,
+    "baro_altitude": 10980.42,
+    "geo_altitude": 11262.36
+  },
+  {
+    "icao24": "440604",
+    "callsign": "AUA907",
+    "origin_country": "Austria",
+    "velocity": 225.3,
+    "baro_altitude": 10393.68,
+    "geo_altitude": 10652.76
+  },
+  {
+    "icao24": "4b9df5",
+    "callsign": "THY6456",
+    "origin_country": "Turkey",
+    "velocity": 244.46,
+    "baro_altitude": 11140.44,
+    "geo_altitude": 11506.2
+  },
+  {
+    "icao24": "155c32",
+    "callsign": "RWZ1015",
+    "origin_country": "Russian Federation",
+    "velocity": 232.1,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10233.66
+  },
+  {
+    "icao24": "adb41e",
+    "callsign": "N982RW",
+    "origin_country": "United States",
+    "velocity": 278.03,
+    "baro_altitude": 12496.8,
+    "geo_altitude": 12793.98
+  },
+  {
+    "icao24": "4b9e4b",
+    "callsign": "STW384",
+    "origin_country": "Turkey",
+    "velocity": 10.29,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "407f8c",
+    "callsign": "EXS58N",
+    "origin_country": "United Kingdom",
+    "velocity": 233.03,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11315.7
+  },
+  {
+    "icao24": "406ae9",
+    "callsign": "TOM2WA",
+    "origin_country": "United Kingdom",
+    "velocity": 234.11,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "5100fa",
+    "callsign": "BRU922",
+    "origin_country": "Belarus",
+    "velocity": 27.78,
+    "baro_altitude": 4518.66,
+    "geo_altitude": 3550.92
+  },
+  {
+    "icao24": "4bb973",
+    "callsign": "TCNKS",
+    "origin_country": "Turkey",
+    "velocity": 10.8,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "48c2b8",
+    "callsign": "RYR7433",
+    "origin_country": "Poland",
+    "velocity": 179.41,
+    "baro_altitude": 5067.3,
+    "geo_altitude": 5234.94
+  },
+  {
+    "icao24": "48c2b2",
+    "callsign": "RYR6887",
+    "origin_country": "Poland",
+    "velocity": 167.76,
+    "baro_altitude": 7010.4,
+    "geo_altitude": 7231.38
+  },
+  {
+    "icao24": "48c2b0",
+    "callsign": "RYR7UB",
+    "origin_country": "Poland",
+    "velocity": 7.72,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "48c2a4",
+    "callsign": "RYR1ZR",
+    "origin_country": "Poland",
+    "velocity": 106.01,
+    "baro_altitude": 1165.86,
+    "geo_altitude": 1196.34
+  },
+  {
+    "icao24": "71c535",
+    "callsign": "KAL970",
+    "origin_country": "Republic of Korea",
+    "velocity": 275.76,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11490.96
+  },
+  {
+    "icao24": "5113dd",
+    "callsign": "VARU1",
+    "origin_country": "Estonia",
+    "velocity": 1.29,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "5113ce",
+    "callsign": "FORUS11",
+    "origin_country": "Estonia",
+    "velocity": 5.14,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "48c12c",
+    "callsign": "RYR8908",
+    "origin_country": "Poland",
+    "velocity": 170.34,
+    "baro_altitude": 8061.96,
+    "geo_altitude": 3604.26
+  },
+  {
+    "icao24": "48c131",
+    "callsign": "RYR9XL",
+    "origin_country": "Poland",
+    "velocity": 122.2,
+    "baro_altitude": 2362.2,
+    "geo_altitude": 2468.88
+  },
+  {
+    "icao24": "48c128",
+    "callsign": "RYR5DV",
+    "origin_country": "Poland",
+    "velocity": 14.4,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4a482d",
+    "callsign": "ISR716",
+    "origin_country": "Romania",
+    "velocity": 743.54,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 10858.5
+  },
+  {
+    "icao24": "4bb842",
+    "callsign": "PGT43AN",
+    "origin_country": "Turkey",
+    "velocity": 352.82,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11079.48
+  },
+  {
+    "icao24": "4bb843",
+    "callsign": "PGT82KF",
+    "origin_country": "Turkey",
+    "velocity": 219.05,
+    "baro_altitude": 10957.56,
+    "geo_altitude": 11254.74
+  },
+  {
+    "icao24": "4bb850",
+    "callsign": "PGT5710",
+    "origin_country": "Turkey",
+    "velocity": 245.87,
+    "baro_altitude": 11292.84,
+    "geo_altitude": 11628.12
+  },
+  {
+    "icao24": "4bb859",
+    "callsign": "PGT14NL",
+    "origin_country": "Turkey",
+    "velocity": 72.7,
+    "baro_altitude": 228.6,
+    "geo_altitude": 259.08
+  },
+  {
+    "icao24": "4bb853",
+    "callsign": "PGT5822",
+    "origin_country": "Turkey",
+    "velocity": 231.1,
+    "baro_altitude": 10675.62,
+    "geo_altitude": 10919.46
+  },
+  {
+    "icao24": "4bb852",
+    "callsign": "PGT445V",
+    "origin_country": "Turkey",
+    "velocity": 227.29,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11254.74
+  },
+  {
+    "icao24": "504e59",
+    "callsign": "ATG6631",
+    "origin_country": "Republic of Moldova",
+    "velocity": 248.2,
+    "baro_altitude": 9753.6,
+    "geo_altitude": 9997.44
+  },
+  {
+    "icao24": "4bb866",
+    "callsign": "PGT37Z",
+    "origin_country": "Turkey",
+    "velocity": 218.35,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11955.78
+  },
+  {
+    "icao24": "4bb863",
+    "callsign": "PGT318",
+    "origin_country": "Turkey",
+    "velocity": 120.53,
+    "baro_altitude": 1638.3,
+    "geo_altitude": 1722.12
+  },
+  {
+    "icao24": "504e65",
+    "callsign": "FIE232",
+    "origin_country": "Republic of Moldova",
+    "velocity": 246.45,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11658.6
+  },
+  {
+    "icao24": "4bb879",
+    "callsign": "PGT7318",
+    "origin_country": "Turkey",
+    "velocity": 145.4,
+    "baro_altitude": 1653.54,
+    "geo_altitude": 1744.98
+  },
+  {
+    "icao24": "48c22e",
+    "callsign": "RYS3039",
+    "origin_country": "Poland",
+    "velocity": 221.09,
+    "baro_altitude": 11285.22,
+    "geo_altitude": 11612.88
+  },
+  {
+    "icao24": "48c22b",
+    "callsign": "RYR1UN",
+    "origin_country": "Poland",
+    "velocity": 168.47,
+    "baro_altitude": 4876.8,
+    "geo_altitude": 5052.06
+  },
+  {
+    "icao24": "48c234",
+    "callsign": "RYR8PF",
+    "origin_country": "Poland",
+    "velocity": 219.71,
+    "baro_altitude": 10965.18,
+    "geo_altitude": 8633.46
+  },
+  {
+    "icao24": "48c232",
+    "callsign": "RYR518E",
+    "origin_country": "Poland",
+    "velocity": 74.41,
+    "baro_altitude": 342.9,
+    "geo_altitude": 358.14
+  },
+  {
+    "icao24": "48c229",
+    "callsign": "RYR87ZH",
+    "origin_country": "Poland",
+    "velocity": 80.58,
+    "baro_altitude": 320.04,
+    "geo_altitude": 342.9
+  },
+  {
+    "icao24": "48c227",
+    "callsign": "RYR4YD",
+    "origin_country": "Poland",
+    "velocity": 230.03,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11231.88
+  },
+  {
+    "icao24": "48c220",
+    "callsign": "RYR9412",
+    "origin_country": "Poland",
+    "velocity": 203.19,
+    "baro_altitude": 8100.06,
+    "geo_altitude": 8077.2
+  },
+  {
+    "icao24": "8013c2",
+    "callsign": "AIC2030",
+    "origin_country": "India",
+    "velocity": 257.91,
+    "baro_altitude": 11285.22,
+    "geo_altitude": 11620.5
+  },
+  {
+    "icao24": "06a0e5",
+    "callsign": "QTR67H",
+    "origin_country": "Qatar",
+    "velocity": 245.19,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11551.92
+  },
+  {
+    "icao24": "71c746",
+    "callsign": "KAL932",
+    "origin_country": "Republic of Korea",
+    "velocity": 244.68,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11551.92
+  },
+  {
+    "icao24": "4bb745",
+    "callsign": "HMZ6396",
+    "origin_country": "Turkey",
+    "velocity": 273.57,
+    "baro_altitude": 13716.0,
+    "geo_altitude": 14058.9
+  },
+  {
+    "icao24": "71c706",
+    "callsign": "TWB402",
+    "origin_country": "Republic of Korea",
+    "velocity": 261.96,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "4b181c",
+    "callsign": "SWR1886",
+    "origin_country": "Switzerland",
+    "velocity": 225.24,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11567.16
+  },
+  {
+    "icao24": "47be7c",
+    "callsign": "WIF3EV",
+    "origin_country": "Norway",
+    "velocity": 130.41,
+    "baro_altitude": 5791.2,
+    "geo_altitude": 5814.06
+  },
+  {
+    "icao24": "3c65c5",
+    "callsign": "DLH1560",
+    "origin_country": "Germany",
+    "velocity": 242.36,
+    "baro_altitude": 11292.84,
+    "geo_altitude": 11582.4
+  },
+  {
+    "icao24": "40805d",
+    "callsign": "WUK76",
+    "origin_country": "United Kingdom",
+    "velocity": 245.18,
+    "baro_altitude": 10683.24,
+    "geo_altitude": 10949.94
+  },
+  {
+    "icao24": "408067",
+    "callsign": "EXS82BQ",
+    "origin_country": "United Kingdom",
+    "velocity": 232.86,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "3c674e",
+    "callsign": "DLH5PJ",
+    "origin_country": "Germany",
+    "velocity": 156.3,
+    "baro_altitude": 3086.1,
+    "geo_altitude": 3200.4
+  },
+  {
+    "icao24": "40804e",
+    "callsign": "WUK9F",
+    "origin_country": "United Kingdom",
+    "velocity": 227.66,
+    "baro_altitude": 9479.28,
+    "geo_altitude": 10942.32
+  },
+  {
+    "icao24": "3c6702",
+    "callsign": "DLH732",
+    "origin_country": "Germany",
+    "velocity": 254.54,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11559.54
+  },
+  {
+    "icao24": "3c6716",
+    "callsign": "DLH727",
+    "origin_country": "Germany",
+    "velocity": 224.21,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11894.82
+  },
+  {
+    "icao24": "02a1a2",
+    "callsign": "LBT805",
+    "origin_country": "Tunisia",
+    "velocity": 227.2,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 10599.42
+  },
+  {
+    "icao24": "0a004b",
+    "callsign": "DAH3020",
+    "origin_country": "Algeria",
+    "velocity": 252.98,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 11026.14
+  },
+  {
+    "icao24": "3c64a5",
+    "callsign": "DLH2558",
+    "origin_country": "Germany",
+    "velocity": 225.93,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10934.7
+  },
+  {
+    "icao24": "3c64a8",
+    "callsign": "DLH2FN",
+    "origin_country": "Germany",
+    "velocity": 214.02,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10957.56
+  },
+  {
+    "icao24": "4080e4",
+    "callsign": "BAW720",
+    "origin_country": "United Kingdom",
+    "velocity": 237.25,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11612.88
+  },
+  {
+    "icao24": "3c648a",
+    "callsign": "DLH1TV",
+    "origin_country": "Germany",
+    "velocity": 115.21,
+    "baro_altitude": 708.66,
+    "geo_altitude": 746.76
+  },
+  {
+    "icao24": "151de5",
+    "callsign": "SDM6876",
+    "origin_country": "Russian Federation",
+    "velocity": 244.16,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11445.24
+  },
+  {
+    "icao24": "151de8",
+    "callsign": "SDM6129",
+    "origin_country": "Russian Federation",
+    "velocity": 4.12,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 9098.28
+  },
+  {
+    "icao24": "151ddb",
+    "callsign": "AFL1587",
+    "origin_country": "Russian Federation",
+    "velocity": 27.7,
+    "baro_altitude": 3223.26,
+    "geo_altitude": 2263.14
+  },
+  {
+    "icao24": "151dd2",
+    "callsign": "AFL1869",
+    "origin_country": "Russian Federation",
+    "velocity": 242.17,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 9692.64
+  },
+  {
+    "icao24": "151dcb",
+    "callsign": "AFL1480",
+    "origin_country": "Russian Federation",
+    "velocity": 232.34,
+    "baro_altitude": 10066.02,
+    "geo_altitude": 10203.18
+  },
+  {
+    "icao24": "151df7",
+    "callsign": "SDM6441",
+    "origin_country": "Russian Federation",
+    "velocity": 2.77,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 10317.48
+  },
+  {
+    "icao24": "151f3d",
+    "callsign": "LSK3533",
+    "origin_country": "Russian Federation",
+    "velocity": 4.12,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 10927.08
+  },
+  {
+    "icao24": "a7e6c7",
+    "callsign": "UPS2",
+    "origin_country": "United States",
+    "velocity": 239.17,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10332.72
+  },
+  {
+    "icao24": "4246b5",
+    "callsign": "AHY8237",
+    "origin_country": "United Kingdom",
+    "velocity": 68.78,
+    "baro_altitude": 502.92,
+    "geo_altitude": 556.26
+  },
+  {
+    "icao24": "485788",
+    "callsign": "KLM809",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 243.7,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10942.32
+  },
+  {
+    "icao24": "151e62",
+    "callsign": "NWS253",
+    "origin_country": "Russian Federation",
+    "velocity": 243.35,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "151e55",
+    "callsign": "PBD6839",
+    "origin_country": "Russian Federation",
+    "velocity": 227.54,
+    "baro_altitude": 7406.64,
+    "geo_altitude": 11132.82
+  },
+  {
+    "icao24": "151e5b",
+    "callsign": "PBD6521",
+    "origin_country": "Russian Federation",
+    "velocity": 1.03,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "3d7009",
+    "callsign": "DFORH",
+    "origin_country": "Germany",
+    "velocity": 119.32,
+    "baro_altitude": 7178.04,
+    "geo_altitude": 7414.26
+  },
+  {
+    "icao24": "151e0c",
+    "callsign": "PBD6513",
+    "origin_country": "Russian Federation",
+    "velocity": 3.86,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "151e0d",
+    "callsign": "PBD591",
+    "origin_country": "Russian Federation",
+    "velocity": 34.47,
+    "baro_altitude": 2918.46,
+    "geo_altitude": 1958.34
+  },
+  {
+    "icao24": "151e26",
+    "callsign": "TYA413",
+    "origin_country": "Russian Federation",
+    "velocity": 4.12,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 9098.28
+  },
+  {
+    "icao24": "151e27",
+    "callsign": "TYA405",
+    "origin_country": "Russian Federation",
+    "velocity": 32.41,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 10317.48
+  },
+  {
+    "icao24": "151d82",
+    "callsign": "UTA876",
+    "origin_country": "Russian Federation",
+    "velocity": 249.14,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 12237.72
+  },
+  {
+    "icao24": "151d76",
+    "callsign": "AZV3022",
+    "origin_country": "Russian Federation",
+    "velocity": 253.35,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10995.66
+  },
+  {
+    "icao24": "151d4a",
+    "callsign": "AZV439",
+    "origin_country": "Russian Federation",
+    "velocity": 231.15,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 10416.54
+  },
+  {
+    "icao24": "151d58",
+    "callsign": "UTA375",
+    "origin_country": "Russian Federation",
+    "velocity": 175.37,
+    "baro_altitude": 4450.08,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "151d9d",
+    "callsign": "AFL069",
+    "origin_country": "Russian Federation",
+    "velocity": 34.5,
+    "baro_altitude": 6568.44,
+    "geo_altitude": 5608.32
+  },
+  {
+    "icao24": "78100a",
+    "callsign": "CCA907",
+    "origin_country": "China",
+    "velocity": 244.62,
+    "baro_altitude": 10355.58,
+    "geo_altitude": 10507.98
+  },
+  {
+    "icao24": "4601f6",
+    "callsign": "FIN1T",
+    "origin_country": "Finland",
+    "velocity": 103.18,
+    "baro_altitude": 3093.72,
+    "geo_altitude": 3124.2
+  },
+  {
+    "icao24": "4601f4",
+    "callsign": "FIN3PT",
+    "origin_country": "Finland",
+    "velocity": 99.33,
+    "baro_altitude": 1790.7,
+    "geo_altitude": 1813.56
+  },
+  {
+    "icao24": "4601f9",
+    "callsign": "FIN511",
+    "origin_country": "Finland",
+    "velocity": 133.85,
+    "baro_altitude": 2598.42,
+    "geo_altitude": 2674.62
+  },
+  {
+    "icao24": "47ba1d",
+    "callsign": "SAS50P",
+    "origin_country": "Norway",
+    "velocity": 178.67,
+    "baro_altitude": 3863.34,
+    "geo_altitude": 3916.68
+  },
+  {
+    "icao24": "4601fb",
+    "callsign": "FIN321",
+    "origin_country": "Finland",
+    "velocity": 8.23,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4601fa",
+    "callsign": "FIN58E",
+    "origin_country": "Finland",
+    "velocity": 143.36,
+    "baro_altitude": 4884.42,
+    "geo_altitude": 4960.62
+  },
+  {
+    "icao24": "4bab45",
+    "callsign": "THY9NX",
+    "origin_country": "Turkey",
+    "velocity": 140.78,
+    "baro_altitude": 2362.2,
+    "geo_altitude": 2484.12
+  },
+  {
+    "icao24": "4bab46",
+    "callsign": "THY1FV",
+    "origin_country": "Turkey",
+    "velocity": 188.21,
+    "baro_altitude": 4617.72,
+    "geo_altitude": 4792.98
+  },
+  {
+    "icao24": "7608eb",
+    "callsign": "PIA786",
+    "origin_country": "Pakistan",
+    "velocity": 253.77,
+    "baro_altitude": 11269.98,
+    "geo_altitude": 11574.78
+  },
+  {
+    "icao24": "4baac1",
+    "callsign": "THY6894",
+    "origin_country": "Turkey",
+    "velocity": 230.27,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12161.52
+  },
+  {
+    "icao24": "781161",
+    "callsign": "CCA908",
+    "origin_country": "China",
+    "velocity": 157.99,
+    "baro_altitude": 3322.32,
+    "geo_altitude": 3337.56
+  },
+  {
+    "icao24": "4bab26",
+    "callsign": "THY1PS",
+    "origin_country": "Turkey",
+    "velocity": 188.5,
+    "baro_altitude": 3665.22,
+    "geo_altitude": 3802.38
+  },
+  {
+    "icao24": "782445",
+    "callsign": "CQH9916",
+    "origin_country": "China",
+    "velocity": 236.75,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10988.04
+  },
+  {
+    "icao24": "781112",
+    "callsign": "CXA825",
+    "origin_country": "China",
+    "velocity": 239.51,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11148.06
+  },
+  {
+    "icao24": "4baa43",
+    "callsign": "THY5YG",
+    "origin_country": "Turkey",
+    "velocity": 229.47,
+    "baro_altitude": 9753.6,
+    "geo_altitude": 9989.82
+  },
+  {
+    "icao24": "4baa48",
+    "callsign": "N/A",
+    "origin_country": "Turkey",
+    "velocity": 222.44,
+    "baro_altitude": 9761.22,
+    "geo_altitude": 9951.72
+  },
+  {
+    "icao24": "4baa49",
+    "callsign": "THY2GR",
+    "origin_country": "Turkey",
+    "velocity": 229.71,
+    "baro_altitude": 10370.82,
+    "geo_altitude": 10370.82
+  },
+  {
+    "icao24": "4baa4c",
+    "callsign": "THY9EC",
+    "origin_country": "Turkey",
+    "velocity": 575.06,
+    "baro_altitude": 10020.3,
+    "geo_altitude": 9616.44
+  },
+  {
+    "icao24": "4baa85",
+    "callsign": "THY3020",
+    "origin_country": "Turkey",
+    "velocity": 226.59,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4baa93",
+    "callsign": "TKJ3KC",
+    "origin_country": "Turkey",
+    "velocity": 248.01,
+    "baro_altitude": 11285.22,
+    "geo_altitude": 11612.88
+  },
+  {
+    "icao24": "4868f8",
+    "callsign": "KLM89E",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 235.89,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11422.38
+  },
+  {
+    "icao24": "4a1921",
+    "callsign": "HYS391",
+    "origin_country": "Romania",
+    "velocity": 204.31,
+    "baro_altitude": 11567.16,
+    "geo_altitude": 8282.94
+  },
+  {
+    "icao24": "4baa62",
+    "callsign": "THY8TW",
+    "origin_country": "Turkey",
+    "velocity": 221.85,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11193.78
+  },
+  {
+    "icao24": "45d064",
+    "callsign": "VKG471",
+    "origin_country": "Denmark",
+    "velocity": 238.35,
+    "baro_altitude": 10378.44,
+    "geo_altitude": 10683.24
+  },
+  {
+    "icao24": "4a068d",
+    "callsign": "ROT266Y",
+    "origin_country": "Romania",
+    "velocity": 133.93,
+    "baro_altitude": 5486.4,
+    "geo_altitude": 5661.66
+  },
+  {
+    "icao24": "4bbd09",
+    "callsign": "TKJ4EP",
+    "origin_country": "Turkey",
+    "velocity": 233.43,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11879.58
+  },
+  {
+    "icao24": "4a4d79",
+    "callsign": "HYS7382",
+    "origin_country": "Romania",
+    "velocity": 244.04,
+    "baro_altitude": 10645.14,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "4baa12",
+    "callsign": "THY8WY",
+    "origin_country": "Turkey",
+    "velocity": 113.35,
+    "baro_altitude": 1821.18,
+    "geo_altitude": 1920.24
+  },
+  {
+    "icao24": "4601fc",
+    "callsign": "FIN1045",
+    "origin_country": "Finland",
+    "velocity": 126.31,
+    "baro_altitude": 4876.8,
+    "geo_altitude": 4975.86
+  },
+  {
+    "icao24": "4bbd0e",
+    "callsign": "TKJ3NA",
+    "origin_country": "Turkey",
+    "velocity": 79.83,
+    "baro_altitude": 228.6,
+    "geo_altitude": 266.7
+  },
+  {
+    "icao24": "4bcde9",
+    "callsign": "SXS3DZ",
+    "origin_country": "Turkey",
+    "velocity": 225.33,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11963.4
+  },
+  {
+    "icao24": "4bcde7",
+    "callsign": "SXS5NH",
+    "origin_country": "Turkey",
+    "velocity": 232.16,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12252.96
+  },
+  {
+    "icao24": "4bcde6",
+    "callsign": "SXS7HJ",
+    "origin_country": "Turkey",
+    "velocity": 239.8,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11620.5
+  },
+  {
+    "icao24": "48664a",
+    "callsign": "CAI3X",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 228.58,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11285.22
+  },
+  {
+    "icao24": "4bcdd2",
+    "callsign": "SXS9NX",
+    "origin_country": "Turkey",
+    "velocity": 220.55,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11483.34
+  },
+  {
+    "icao24": "4bcdce",
+    "callsign": "SXS5HU",
+    "origin_country": "Turkey",
+    "velocity": 227.9,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12230.1
+  },
+  {
+    "icao24": "491d8b",
+    "callsign": "NJE349E",
+    "origin_country": "Portugal",
+    "velocity": 270.87,
+    "baro_altitude": 11879.58,
+    "geo_altitude": 12192.0
+  },
+  {
+    "icao24": "706130",
+    "callsign": "JZR218",
+    "origin_country": "Kuwait",
+    "velocity": 251.46,
+    "baro_altitude": 8610.6,
+    "geo_altitude": 10980.42
+  },
+  {
+    "icao24": "4bce45",
+    "callsign": "SXS2WP",
+    "origin_country": "Turkey",
+    "velocity": 233.16,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12184.38
+  },
+  {
+    "icao24": "70612e",
+    "callsign": "JZR5323",
+    "origin_country": "Kuwait",
+    "velocity": 246.8,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11597.64
+  },
+  {
+    "icao24": "4243c3",
+    "callsign": "AZG204",
+    "origin_country": "United Kingdom",
+    "velocity": 261.92,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11574.78
+  },
+  {
+    "icao24": "8880f8",
+    "callsign": "HVN56",
+    "origin_country": "Viet Nam",
+    "velocity": 257.23,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca645",
+    "callsign": "RYR5YF",
+    "origin_country": "Ireland",
+    "velocity": 193.96,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 4572.0
+  },
+  {
+    "icao24": "4bcca9",
+    "callsign": "SXS964",
+    "origin_country": "Turkey",
+    "velocity": 245.65,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12199.62
+  },
+  {
+    "icao24": "4bccad",
+    "callsign": "SXS8LA",
+    "origin_country": "Turkey",
+    "velocity": 232.54,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12252.96
+  },
+  {
+    "icao24": "4bce09",
+    "callsign": "SXS1BA",
+    "origin_country": "Turkey",
+    "velocity": 241.17,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11590.02
+  },
+  {
+    "icao24": "4bce06",
+    "callsign": "SXS5KX",
+    "origin_country": "Turkey",
+    "velocity": 213.44,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10934.7
+  },
+  {
+    "icao24": "4bce15",
+    "callsign": "SXS1FG",
+    "origin_country": "Turkey",
+    "velocity": 222.79,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "869210",
+    "callsign": "ANA212",
+    "origin_country": "Japan",
+    "velocity": 257.77,
+    "baro_altitude": 9448.8,
+    "geo_altitude": 9761.22
+  },
+  {
+    "icao24": "48ad85",
+    "callsign": "LOT7JF",
+    "origin_country": "Poland",
+    "velocity": 852.17,
+    "baro_altitude": 3185.16,
+    "geo_altitude": 6842.76
+  },
+  {
+    "icao24": "48ad86",
+    "callsign": "LOT635",
+    "origin_country": "Poland",
+    "velocity": 208.9,
+    "baro_altitude": 7429.5,
+    "geo_altitude": 7612.38
+  },
+  {
+    "icao24": "76ccce",
+    "callsign": "N/A",
+    "origin_country": "Singapore",
+    "velocity": 226.08,
+    "baro_altitude": 12199.62,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "76cce7",
+    "callsign": "SIA21",
+    "origin_country": "Singapore",
+    "velocity": 250.95,
+    "baro_altitude": 11894.82,
+    "geo_altitude": 12138.66
+  },
+  {
+    "icao24": "5140d5",
+    "callsign": "IGT1179",
+    "origin_country": "Georgia",
+    "velocity": 11.32,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "a61c53",
+    "callsign": "GTI8074",
+    "origin_country": "United States",
+    "velocity": 261.12,
+    "baro_altitude": 11262.36,
+    "geo_altitude": 11483.34
+  },
+  {
+    "icao24": "5140de",
+    "callsign": "FIE533",
+    "origin_country": "Georgia",
+    "velocity": 211.02,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 10690.86
+  },
+  {
+    "icao24": "5140e1",
+    "callsign": "CMS512",
+    "origin_country": "Georgia",
+    "velocity": 235.69,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 10599.42
+  },
+  {
+    "icao24": "40766d",
+    "callsign": "EXS14JP",
+    "origin_country": "United Kingdom",
+    "velocity": 235.85,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11940.54
+  },
+  {
+    "icao24": "4074b6",
+    "callsign": "EZY52DQ",
+    "origin_country": "United Kingdom",
+    "velocity": 229.88,
+    "baro_altitude": 11590.02,
+    "geo_altitude": 11772.9
+  },
+  {
+    "icao24": "48ada9",
+    "callsign": "LOT7YE",
+    "origin_country": "Poland",
+    "velocity": 177.85,
+    "baro_altitude": 3863.34,
+    "geo_altitude": 3954.78
+  },
+  {
+    "icao24": "010274",
+    "callsign": "NMA616",
+    "origin_country": "Egypt",
+    "velocity": 221.44,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10896.6
+  },
+  {
+    "icao24": "010276",
+    "callsign": "RSX322",
+    "origin_country": "Egypt",
+    "velocity": 34.65,
+    "baro_altitude": 10370.82,
+    "geo_altitude": 3368.04
+  },
+  {
+    "icao24": "01025b",
+    "callsign": "MSC933",
+    "origin_country": "Egypt",
+    "velocity": 233.96,
+    "baro_altitude": 11590.02,
+    "geo_altitude": 11894.82
+  },
+  {
+    "icao24": "01025f",
+    "callsign": "RSX337",
+    "origin_country": "Egypt",
+    "velocity": 241.56,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "3951c2",
+    "callsign": "AFR6726",
+    "origin_country": "France",
+    "velocity": 266.19,
+    "baro_altitude": 9448.8,
+    "geo_altitude": 9723.12
+  },
+  {
+    "icao24": "868078",
+    "callsign": "JAL47D",
+    "origin_country": "Japan",
+    "velocity": 248.2,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10683.24
+  },
+  {
+    "icao24": "010237",
+    "callsign": "NMA630",
+    "origin_country": "Egypt",
+    "velocity": 236.74,
+    "baro_altitude": 11262.36,
+    "geo_altitude": 10683.24
+  },
+  {
+    "icao24": "48ae24",
+    "callsign": "LOT79",
+    "origin_country": "Poland",
+    "velocity": 220.6,
+    "baro_altitude": 7741.92,
+    "geo_altitude": 7962.9
+  },
+  {
+    "icao24": "48ae20",
+    "callsign": "LOT80",
+    "origin_country": "Poland",
+    "velocity": 232.96,
+    "baro_altitude": 11590.02,
+    "geo_altitude": 11917.68
+  },
+  {
+    "icao24": "601834",
+    "callsign": "TUA446",
+    "origin_country": "Turkmenistan",
+    "velocity": 237.65,
+    "baro_altitude": 11269.98,
+    "geo_altitude": 11559.54
+  },
+  {
+    "icao24": "01028d",
+    "callsign": "NIA7304",
+    "origin_country": "Egypt",
+    "velocity": 231.61,
+    "baro_altitude": 10675.62,
+    "geo_altitude": 10965.18
+  },
+  {
+    "icao24": "01027c",
+    "callsign": "NMA646",
+    "origin_country": "Egypt",
+    "velocity": 220.07,
+    "baro_altitude": 10370.82,
+    "geo_altitude": 10660.38
+  },
+  {
+    "icao24": "461e21",
+    "callsign": "FIN1RC",
+    "origin_country": "Finland",
+    "velocity": 219.68,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12077.7
+  },
+  {
+    "icao24": "461e1d",
+    "callsign": "FIN4B",
+    "origin_country": "Finland",
+    "velocity": 211.97,
+    "baro_altitude": 9441.18,
+    "geo_altitude": 9083.04
+  },
+  {
+    "icao24": "507c54",
+    "callsign": "UZB256",
+    "origin_country": "Uzbekistan",
+    "velocity": 260.53,
+    "baro_altitude": 12496.8,
+    "geo_altitude": 12832.08
+  },
+  {
+    "icao24": "461e1b",
+    "callsign": "FIN4HX",
+    "origin_country": "Finland",
+    "velocity": 227.26,
+    "baro_altitude": 11925.3,
+    "geo_altitude": 12009.12
+  },
+  {
+    "icao24": "71ba02",
+    "callsign": "KAL902",
+    "origin_country": "Republic of Korea",
+    "velocity": 265.32,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10363.2
+  },
+  {
+    "icao24": "4caeca",
+    "callsign": "RYR7YW",
+    "origin_country": "Ireland",
+    "velocity": 131.11,
+    "baro_altitude": 5562.6,
+    "geo_altitude": 1813.56
+  },
+  {
+    "icao24": "717ca4",
+    "callsign": "SVA252",
+    "origin_country": "Saudi Arabia",
+    "velocity": 235.05,
+    "baro_altitude": 7559.04,
+    "geo_altitude": 7879.08
+  },
+  {
+    "icao24": "514005",
+    "callsign": "",
+    "origin_country": "Georgia",
+    "velocity": 0.0,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "514004",
+    "callsign": "",
+    "origin_country": "Georgia",
+    "velocity": 74.59,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4cadba",
+    "callsign": "RYR8732",
+    "origin_country": "Ireland",
+    "velocity": 226.22,
+    "baro_altitude": 10660.38,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "4cade2",
+    "callsign": "RYR307R",
+    "origin_country": "Ireland",
+    "velocity": 224.88,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11734.8
+  },
+  {
+    "icao24": "48ac80",
+    "callsign": "LOT3827",
+    "origin_country": "Poland",
+    "velocity": 72.48,
+    "baro_altitude": 670.56,
+    "geo_altitude": 678.18
+  },
+  {
+    "icao24": "48ac81",
+    "callsign": "LOT3911",
+    "origin_country": "Poland",
+    "velocity": 117.03,
+    "baro_altitude": 1706.88,
+    "geo_altitude": 1744.98
+  },
+  {
+    "icao24": "4bd159",
+    "callsign": "CAI5JN",
+    "origin_country": "Turkey",
+    "velocity": 231.4,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11353.8
+  },
+  {
+    "icao24": "4bd156",
+    "callsign": "CAI1HA",
+    "origin_country": "Turkey",
+    "velocity": 224.26,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11269.98
+  },
+  {
+    "icao24": "4bd14f",
+    "callsign": "CAI9044",
+    "origin_country": "Turkey",
+    "velocity": 240.11,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10904.22
+  },
+  {
+    "icao24": "40756c",
+    "callsign": "EZY34PE",
+    "origin_country": "United Kingdom",
+    "velocity": 231.63,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11940.54
+  },
+  {
+    "icao24": "4d2383",
+    "callsign": "RYR9WK",
+    "origin_country": "Malta",
+    "velocity": 191.53,
+    "baro_altitude": 5219.7,
+    "geo_altitude": 5425.44
+  },
+  {
+    "icao24": "4070e9",
+    "callsign": "EXS34RY",
+    "origin_country": "United Kingdom",
+    "velocity": 228.15,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11247.12
+  },
+  {
+    "icao24": "4070e6",
+    "callsign": "EXS4FC",
+    "origin_country": "United Kingdom",
+    "velocity": 240.43,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11300.46
+  },
+  {
+    "icao24": "151fe8",
+    "callsign": "AFL431",
+    "origin_country": "Russian Federation",
+    "velocity": 249.94,
+    "baro_altitude": 10066.02,
+    "geo_altitude": 10370.82
+  },
+  {
+    "icao24": "151fe9",
+    "callsign": "AFL2135",
+    "origin_country": "Russian Federation",
+    "velocity": 230.56,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 7940.04
+  },
+  {
+    "icao24": "4c01e4",
+    "callsign": "ASL16J",
+    "origin_country": "Serbia",
+    "velocity": 0.0,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "3c458b",
+    "callsign": "BOX510",
+    "origin_country": "Germany",
+    "velocity": 256.58,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10972.8
+  },
+  {
+    "icao24": "151ff9",
+    "callsign": "AFL1007",
+    "origin_country": "Russian Federation",
+    "velocity": 4.12,
+    "baro_altitude": 6408.42,
+    "geo_altitude": 5448.3
+  },
+  {
+    "icao24": "4c01eb",
+    "callsign": "ASL136",
+    "origin_country": "Serbia",
+    "velocity": 546.75,
+    "baro_altitude": 10675.62,
+    "geo_altitude": 10881.36
+  },
+  {
+    "icao24": "151fc8",
+    "callsign": "SBI6326",
+    "origin_country": "Russian Federation",
+    "velocity": 216.16,
+    "baro_altitude": 11612.88,
+    "geo_altitude": 11673.84
+  },
+  {
+    "icao24": "45d965",
+    "callsign": "VKG1355",
+    "origin_country": "Denmark",
+    "velocity": 527.05,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11201.4
+  },
+  {
+    "icao24": "86e79a",
+    "callsign": "ANA224",
+    "origin_country": "Japan",
+    "velocity": 634.08,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10957.56
+  },
+  {
+    "icao24": "151eba",
+    "callsign": "SBI2601",
+    "origin_country": "Russian Federation",
+    "velocity": 8.3,
+    "baro_altitude": 11285.22,
+    "geo_altitude": 10325.1
+  },
+  {
+    "icao24": "71be23",
+    "callsign": "KAL510",
+    "origin_country": "Republic of Korea",
+    "velocity": 258.24,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 10355.58
+  },
+  {
+    "icao24": "4cac0f",
+    "callsign": "KZR922",
+    "origin_country": "Ireland",
+    "velocity": 246.9,
+    "baro_altitude": 11269.98,
+    "geo_altitude": 11460.48
+  },
+  {
+    "icao24": "151ed0",
+    "callsign": "SBI3031",
+    "origin_country": "Russian Federation",
+    "velocity": 234.21,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11445.24
+  },
+  {
+    "icao24": "4cac89",
+    "callsign": "RYR1NP",
+    "origin_country": "Ireland",
+    "velocity": 179.54,
+    "baro_altitude": 2910.84,
+    "geo_altitude": 3032.76
+  },
+  {
+    "icao24": "40833c",
+    "callsign": "WUK597",
+    "origin_country": "United Kingdom",
+    "velocity": 228.04,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "86e844",
+    "callsign": "ANA216",
+    "origin_country": "Japan",
+    "velocity": 265.39,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11605.26
+  },
+  {
+    "icao24": "4691c2",
+    "callsign": "AEE543",
+    "origin_country": "Greece",
+    "velocity": 6.17,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4d2161",
+    "callsign": "AHY8004",
+    "origin_country": "Malta",
+    "velocity": 248.71,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10988.04
+  },
+  {
+    "icao24": "4d2143",
+    "callsign": "WMT2166",
+    "origin_country": "Malta",
+    "velocity": 189.05,
+    "baro_altitude": 4091.94,
+    "geo_altitude": 4236.72
+  },
+  {
+    "icao24": "4d204b",
+    "callsign": "WZZ34PR",
+    "origin_country": "Malta",
+    "velocity": 234.44,
+    "baro_altitude": 10850.88,
+    "geo_altitude": 11224.26
+  },
+  {
+    "icao24": "4d2068",
+    "callsign": "WMT6VN",
+    "origin_country": "Malta",
+    "velocity": 430.48,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10881.36
+  },
+  {
+    "icao24": "40717a",
+    "callsign": "EXS6DF",
+    "origin_country": "United Kingdom",
+    "velocity": 218.81,
+    "baro_altitude": 11582.4,
+    "geo_altitude": 11925.3
+  },
+  {
+    "icao24": "71bf82",
+    "callsign": "KAL946",
+    "origin_country": "Republic of Korea",
+    "velocity": 4.12,
+    "baro_altitude": 10058.4,
+    "geo_altitude": 9098.28
+  },
+  {
+    "icao24": "4b194a",
+    "callsign": "SWR7MV",
+    "origin_country": "Switzerland",
+    "velocity": 242.27,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11590.02
+  },
+  {
+    "icao24": "3c66e1",
+    "callsign": "DLH6TJ",
+    "origin_country": "Germany",
+    "velocity": 144.74,
+    "baro_altitude": 1661.16,
+    "geo_altitude": 1737.36
+  },
+  {
+    "icao24": "4692d4",
+    "callsign": "AEE4313",
+    "origin_country": "Greece",
+    "velocity": 230.66,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10934.7
+  },
+  {
+    "icao24": "4d2047",
+    "callsign": "AAE123",
+    "origin_country": "Malta",
+    "velocity": 258.44,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11559.54
+  },
+  {
+    "icao24": "711539",
+    "callsign": "FAD7048",
+    "origin_country": "Saudi Arabia",
+    "velocity": 254.49,
+    "baro_altitude": 8831.58,
+    "geo_altitude": 9113.52
+  },
+  {
+    "icao24": "4b906c",
+    "callsign": "PGT6AK",
+    "origin_country": "Turkey",
+    "velocity": 229.57,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11277.6
+  },
+  {
+    "icao24": "4082cc",
+    "callsign": "TOM98B",
+    "origin_country": "United Kingdom",
+    "velocity": 236.19,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11308.08
+  },
+  {
+    "icao24": "4082ac",
+    "callsign": "EZY95YX",
+    "origin_country": "United Kingdom",
+    "velocity": 230.07,
+    "baro_altitude": 10347.96,
+    "geo_altitude": 10652.76
+  },
+  {
+    "icao24": "43a8f4",
+    "callsign": "TKJ3XU",
+    "origin_country": "United Kingdom",
+    "velocity": 246.23,
+    "baro_altitude": 9502.14,
+    "geo_altitude": 9837.42
+  },
+  {
+    "icao24": "456031",
+    "callsign": "FOLLOW1",
+    "origin_country": "Bulgaria",
+    "velocity": 2.57,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "451cc1",
+    "callsign": "ASL81R",
+    "origin_country": "Bulgaria",
+    "velocity": 65.38,
+    "baro_altitude": 259.08,
+    "geo_altitude": 281.94
+  },
+  {
+    "icao24": "4bc88f",
+    "callsign": "PGT4343",
+    "origin_country": "Turkey",
+    "velocity": 226.71,
+    "baro_altitude": 10363.2,
+    "geo_altitude": 10767.06
+  },
+  {
+    "icao24": "4bc890",
+    "callsign": "PGT2385",
+    "origin_country": "Turkey",
+    "velocity": 226.64,
+    "baro_altitude": 8938.26,
+    "geo_altitude": 9357.36
+  },
+  {
+    "icao24": "780a9b",
+    "callsign": "CPA256",
+    "origin_country": "China",
+    "velocity": 247.61,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11536.68
+  },
+  {
+    "icao24": "4c8085",
+    "callsign": "CYF461",
+    "origin_country": "Cyprus",
+    "velocity": 223.07,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11559.54
+  },
+  {
+    "icao24": "48af0b",
+    "callsign": "LOT7CJ",
+    "origin_country": "Poland",
+    "velocity": 80.82,
+    "baro_altitude": 822.96,
+    "geo_altitude": 830.58
+  },
+  {
+    "icao24": "48adac",
+    "callsign": "LOT3803",
+    "origin_country": "Poland",
+    "velocity": 106.38,
+    "baro_altitude": 1463.04,
+    "geo_altitude": 1501.14
+  },
+  {
+    "icao24": "152052",
+    "callsign": "SVR775",
+    "origin_country": "Russian Federation",
+    "velocity": 136.06,
+    "baro_altitude": 1310.64,
+    "geo_altitude": 1310.64
+  },
+  {
+    "icao24": "4b8e47",
+    "callsign": "PGT212",
+    "origin_country": "Turkey",
+    "velocity": 249.14,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 12237.72
+  },
+  {
+    "icao24": "503ee9",
+    "callsign": "MEISTRA1",
+    "origin_country": "Lithuania",
+    "velocity": 1.8,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "5113bf",
+    "callsign": "IMUR28",
+    "origin_country": "Estonia",
+    "velocity": 5.14,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "789230",
+    "callsign": "N/A",
+    "origin_country": "China",
+    "velocity": 228.01,
+    "baro_altitude": 10972.8,
+    "geo_altitude": 11292.84
+  },
+  {
+    "icao24": "4bb862",
+    "callsign": "PGT760U",
+    "origin_country": "Turkey",
+    "velocity": 141.26,
+    "baro_altitude": 2727.96,
+    "geo_altitude": 2865.12
+  },
+  {
+    "icao24": "735834",
+    "callsign": "VRH6847",
+    "origin_country": "Islamic Republic of Iran",
+    "velocity": 138.25,
+    "baro_altitude": 2948.94,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "151e4f",
+    "callsign": "PBD559",
+    "origin_country": "Russian Federation",
+    "velocity": 34.93,
+    "baro_altitude": 1562.1,
+    "geo_altitude": 601.98
+  },
+  {
+    "icao24": "440d71",
+    "callsign": "AUA911F",
+    "origin_country": "Austria",
+    "velocity": 225.36,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11559.54
+  },
+  {
+    "icao24": "4007f4",
+    "callsign": "BAW277",
+    "origin_country": "United Kingdom",
+    "velocity": 265.39,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11582.4
+  },
+  {
+    "icao24": "4baac4",
+    "callsign": "THY8SK",
+    "origin_country": "Turkey",
+    "velocity": 177.59,
+    "baro_altitude": 4015.74,
+    "geo_altitude": 4198.62
+  },
+  {
+    "icao24": "4ca8e4",
+    "callsign": "RYR9LD",
+    "origin_country": "Ireland",
+    "velocity": 93.63,
+    "baro_altitude": 685.8,
+    "geo_altitude": 716.28
+  },
+  {
+    "icao24": "706067",
+    "callsign": "KAC172",
+    "origin_country": "Kuwait",
+    "velocity": 239.27,
+    "baro_altitude": 12496.8,
+    "geo_altitude": 12809.22
+  },
+  {
+    "icao24": "501c4b",
+    "callsign": "CTN366",
+    "origin_country": "Croatia",
+    "velocity": 194.77,
+    "baro_altitude": 6431.28,
+    "geo_altitude": 6675.12
+  },
+  {
+    "icao24": "4bce19",
+    "callsign": "SXS8SD",
+    "origin_country": "Turkey",
+    "velocity": 223.91,
+    "baro_altitude": 10980.42,
+    "geo_altitude": 11369.04
+  },
+  {
+    "icao24": "4d0104",
+    "callsign": "CLX4793",
+    "origin_country": "Luxembourg",
+    "velocity": 270.7,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 10988.04
+  },
+  {
+    "icao24": "71ba07",
+    "callsign": "N/A",
+    "origin_country": "Republic of Korea",
+    "velocity": 276.09,
+    "baro_altitude": 11887.2,
+    "geo_altitude": 12100.56
+  },
+  {
+    "icao24": "4cad30",
+    "callsign": "KZR918",
+    "origin_country": "Ireland",
+    "velocity": 249.24,
+    "baro_altitude": 10660.38,
+    "geo_altitude": 10995.66
+  },
+  {
+    "icao24": "151fd1",
+    "callsign": "SBI2625",
+    "origin_country": "Russian Federation",
+    "velocity": 237.19,
+    "baro_altitude": 10668.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "4c01f3",
+    "callsign": "ASL135",
+    "origin_country": "Serbia",
+    "velocity": 3.34,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  },
+  {
+    "icao24": "151ff8",
+    "callsign": "AFL1450",
+    "origin_country": "Russian Federation",
+    "velocity": 28.0,
+    "baro_altitude": 10675.62,
+    "geo_altitude": 9715.5
+  },
+  {
+    "icao24": "45d961",
+    "callsign": "VKG4023",
+    "origin_country": "Denmark",
+    "velocity": 143.98,
+    "baro_altitude": 2385.06,
+    "geo_altitude": 2468.88
+  },
+  {
+    "icao24": "4cac10",
+    "callsign": "KZR912",
+    "origin_country": "Ireland",
+    "velocity": 258.18,
+    "baro_altitude": 10660.38,
+    "geo_altitude": 10881.36
+  },
+  {
+    "icao24": "4081bd",
+    "callsign": "BAW710C",
+    "origin_country": "United Kingdom",
+    "velocity": 234.92,
+    "baro_altitude": 11277.6,
+    "geo_altitude": 11574.78
+  },
+  {
+    "icao24": "4d2003",
+    "callsign": "SEU8657",
+    "origin_country": "Malta",
+    "velocity": 3.09,
+    "baro_altitude": 0.0,
+    "geo_altitude": 0.0
+  }
+]
